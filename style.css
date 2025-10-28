@@ -1,0 +1,109 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: Century;
+}
+
+header{
+    background-image: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url('arcane\ bg.png');
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-blend-mode: darken;
+    min-height: 100px;
+
+}
+
+ul{
+    float: right;
+    list-style-type: none;
+    margin-top: 30px;
+    min-height: 400px;
+    margin-right: 60px;
+    font-size: 17px;
+}
+
+ul li{
+    display: inline-block;
+
+}
+
+ul li a{
+    text-decoration: none;
+    color: #fff;
+    padding: 5px 20px;
+    border: 1px solid transparent;
+    transition: 0.5 ease;
+    font-family: "Michroma", sans-serif;  
+  font-weight: 400;
+  font-style: normal;
+
+}
+
+ul li a:hover{
+    background-color: #fff;
+    color: #000;
+
+}
+
+ul li.active a{
+    background-color: #fff;
+    color: #000;
+}
+
+.logo img{
+    float: left;
+    width: 300px;
+    height: auto;
+}
+
+.main{
+    max-width: 1200px;
+     margin:auto;
+}
+
+.title{
+    position: absolute;
+    top: 38%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    
+}
+
+.title h1{
+    color:#fff;
+    font-size: 85px;
+    text-align: center;
+     font-family: "Caesar Dressing", system-ui;
+  font-weight: 400;
+  font-style: normal;
+    
+}
+
+.desc p{
+    color:#fff;
+    font-size: 20px;
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: "IM Fell Great Primer", serif;
+  font-weight: 400;
+  font-style: normal;
+    width: 40%;
+    text-align: center;
+    margin:auto;
+    
+}
+
+.desc p a:link {
+  color: rgb(255, 253, 154);
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+.desc p a:visited {
+  color: rgb(255, 254, 205);
+  background-color: transparent;
+  text-decoration: underline;
+}

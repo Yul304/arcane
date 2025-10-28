@@ -1,0 +1,186 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: Century;
+}
+
+body{
+background-image: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url('https://media.istockphoto.com/id/1458449584/video/starry-night-sky-starry-night-dark-blue-background-with-starlight-sparkles-twinkling-and.jpg?s=640x640&k=20&c=q91y_4OlLAJyCCkavjzFI76T63KzQUHUvVq1M2EhaMU=');
+}
+
+header{
+    background-repeat: repeat-y;
+    background-attachment: scroll;
+    height: 100vh;
+    background-size: 100% auto;
+    background-position: center;
+    background-blend-mode: darken;
+    min-height: 100px;
+     
+}
+
+ul{
+    float: right;
+    list-style-type: none;
+    margin-top: 30px;
+    
+    margin-right: 60px;
+    font-size: 17px;
+}
+
+ul li{
+    display: inline-block;
+
+}
+
+ul li a{
+    text-decoration: none;
+    color: #fff;
+    padding: 5px 20px;
+    border: 1px solid transparent;
+    transition: 0.5 ease;
+   font-family: "Michroma", sans-serif; 
+  font-weight: 400;
+  font-style: normal;
+
+}
+
+ul li a:hover{
+    background-color: #fff;
+    color: #000;
+
+}
+
+ul li.active a{
+    background-color: #fff;
+    color: #000;
+}
+
+.logo img{
+    float: left;
+    width: 300px;
+    height: auto;
+}
+
+.main{
+    max-width: 1200px;
+     margin:auto;
+}
+
+.title{
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    
+}
+
+.title h1{
+    color:#fff;
+    font-size: 70px;
+    text-align: center;
+    font-family: "Caesar Dressing", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+.CLdesc {
+    color:#fff;
+    font-size: 20px;
+    position: absolute;
+    top: 25%;
+    right: 40%;
+    transform: translate(70%, 30%);
+    font-family: "IM Fell Great Primer", serif;
+  font-weight: 400;
+  font-style: normal;
+    width: 30%;
+    
+}
+
+.CLdesc h2{
+    color:#fff;
+    font-size: 60px;
+    font-family: "Caesar Dressing", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.CLimg{
+    float: left;
+    width: 300px;
+    height: auto;
+    transform: translate(95%, -190%);
+}
+
+
+.AYdesc {
+    color:#fff;
+    font-size: 20px;
+    position: absolute;
+    transform: translate(70%, -60%);
+    font-family: "IM Fell Great Primer", serif;
+  font-weight: 400;
+  font-style: normal;
+    width: 30%;
+    margin-bottom: auto;
+}
+
+.AYdesc h2{
+    color:#fff;
+    font-size: 60px;
+    font-family: "Caesar Dressing", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.AYimg{
+    float: left;
+    width: 300px;
+    height: auto;
+    transform: translate(230%, -55%);
+}
+
+.Edesc h2{
+    color:#ffea2e;
+    font-size: 70px;
+    text-align: center;
+    font-family: "Caesar Dressing", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    transform: translate(0%, -580%);
+
+}
+
+.Edesc p{
+    color:#fff;
+    font-size: 20px;
+    position: absolute;
+    text-align: center;
+    font-family: "IM Fell Great Primer", serif;
+  font-weight: 400;
+  font-style: normal;
+    width: 45%;
+    transform: translate(63%, -505%);
+
+}
+
+.Emmy{
+    width: 300px;
+    height: auto;
+    transform: translate(210%, 20%);
+}
+
+.Edesc p a:link {
+  color: rgb(255, 253, 154);
+  background-color: transparent;
+  text-decoration: underline;
+  
+}
+
+.Edesc p a:visited {
+  color: rgb(255, 254, 205);
+  background-color: transparent;
+  text-decoration: underline;
+}
